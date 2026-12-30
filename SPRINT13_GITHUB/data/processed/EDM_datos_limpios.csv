@@ -1,0 +1,51 @@
+﻿id_registro,edad,sexo,tiene_hijos,numero_hijos,edad_hijo_menor,etapa_familiar,convivencia_hijos,frecuencia_edm,gusto_edm,estres_pre,estres_post,delta_estres,emocion_pre,emocion_post,delta_emocion,energia_pre,energia_post,delta_energia,canciones_conocidas,escucha_completa,sin_interrupciones,protocolo_completo
+1,45,Hombre,No,,,Sin hijos,,Prácticamente todos los días,10,3,3,0,10,10,0,8,8,0,3,Sí,Sí,True
+2,41,Hombre,Sí,1,8,Hijo menor 6 o más años,Sí,Prácticamente todos los días,10,7,6,-1,7,7,0,6,3,-3,5,Sí,Sí,True
+3,47,Hombre,Sí,1,5,Hijo menor 0-5 años,Sí,1-2 días por semana,7,3,2,-1,8,9,1,8,9,1,4,Sí,Sí,True
+4,37,Mujer,No,,,Sin hijos,,Menos de 1 vez al mes,10,10,6,-4,6,6,0,4,5,1,2,No,Sí,False
+5,36,Mujer,No,,,Sin hijos,,1-2 días por semana,7,6,7,1,7,7,0,8,8,0,2,Sí,Sí,True
+6,49,Hombre,Sí,1,11,Hijo menor 6 o más años,No,Prácticamente todos los días,10,7,7,0,7,8,1,8,7,-1,3,No,No,False
+7,39,Hombre,Sí,1,3,Hijo menor 0-5 años,Sí,Prácticamente todos los días,10,5,5,0,10,10,0,10,10,0,3,Sí,Sí,True
+8,37,Mujer,No,,,Sin hijos,,1-2 días por semana,9,7,5,-2,8,10,2,8,10,2,4,Sí,Sí,True
+9,44,Hombre,Sí,2,4,Hijo menor 0-5 años,No,1-4 veces al mes,6,3,4,1,6,6,0,5,5,0,1,No,Sí,False
+10,41,Hombre,Sí,2,6,Hijo menor 6 o más años,Sí,3-5 días por semana,9,8,4,-4,6,9,3,8,9,1,4,Sí,Sí,True
+11,42,Hombre,No,,,Sin hijos,,Prácticamente todos los días,9,4,0,-4,5,3,-2,5,7,2,1,Sí,Sí,True
+12,38,Prefiero no decirlo,No,,,Sin hijos,,1-4 veces al mes,7,4,5,1,6,7,1,5,8,3,5,Sí,Sí,True
+13,47,Mujer,Sí,1,8,Hijo menor 6 o más años,Sí,1-2 días por semana,8,6,2,-4,5,9,4,5,10,5,0,Sí,Sí,True
+14,43,Mujer,No,,,Sin hijos,,Menos de 1 vez al mes,4,5,5,0,5,3,-2,3,3,0,0,Sí,Sí,True
+15,58,Mujer,Sí,2,20,Hijo menor 6 o más años,No,Menos de 1 vez al mes,5,5,4,-1,8,9,1,6,9,3,1,Sí,Sí,True
+16,37,Mujer,Sí,3,1,Hijo menor 0-5 años,Sí,Prácticamente todos los días,10,6,6,0,6,6,0,3,5,2,2,Sí,No,False
+17,49,Hombre,No,,,Sin hijos,,1-4 veces al mes,8,7,6,-1,7,7,0,6,7,1,3,Sí,Sí,True
+18,55,Hombre,Sí,2,18,Hijo menor 6 o más años,Sí,1-4 veces al mes,5,10,8,-2,8,10,2,10,10,0,4,Sí,Sí,True
+19,39,Mujer,No,,,Sin hijos,,3-5 días por semana,9,7,6,-1,7,7,0,4,5,1,4,Sí,Sí,True
+20,39,Mujer,Sí,2,8,Hijo menor 6 o más años,Sí,1-4 veces al mes,7,9,3,-6,4,7,3,6,8,2,4,Sí,Sí,True
+21,39,Mujer,Sí,Más de 3,5,Hijo menor 0-5 años,Sí,1-4 veces al mes,10,8,5,-3,7,10,3,9,10,1,2,No,No,False
+22,39,Hombre,Sí,1,6,Hijo menor 6 o más años,Sí,3-5 días por semana,10,5,3,-2,6,7,1,6,8,2,4,Sí,Sí,True
+23,40,Hombre,No,,,Sin hijos,,Prácticamente todos los días,10,6,5,-1,8,8,0,8,7,-1,5,Sí,Sí,True
+24,40,Hombre,No,,,Sin hijos,,Prácticamente todos los días,8,7,6,-1,6,7,1,8,8,0,2,No,No,False
+25,42,Hombre,No,,,Sin hijos,,1-2 días por semana,9,6,5,-1,3,5,2,6,8,2,3,Sí,Sí,True
+26,49,Mujer,Sí,2,10,Hijo menor 6 o más años,No,Menos de 1 vez al mes,7,9,10,1,9,9,0,6,9,3,0,No,No,False
+27,45,Mujer,Sí,1,6,Hijo menor 6 o más años,Sí,3-5 días por semana,10,6,3,-3,6,8,2,5,8,3,5,Sí,No,False
+28,47,Hombre,No,,,Sin hijos,,1-2 días por semana,8,6,6,0,8,8,0,7,8,1,3,No,No,False
+29,42,Mujer,Sí,1,5,Hijo menor 0-5 años,No,1-2 días por semana,6,5,3,-2,5,7,2,7,8,1,2,Sí,Sí,True
+30,38,Hombre,No,,,Sin hijos,,Prácticamente todos los días,10,4,8,4,8,8,0,7,10,3,5,Sí,Sí,True
+31,30,Mujer,No,,,Sin hijos,,1-2 días por semana,10,7,5,-2,5,6,1,6,8,2,4,Sí,Sí,True
+32,44,Mujer,Sí,1,24,Hijo menor 6 o más años,Sí,Menos de 1 vez al mes,8,7,5,-2,6,5,-1,5,5,0,5,No,Sí,False
+33,49,Mujer,No,,,Sin hijos,,3-5 días por semana,8,4,3,-1,8,9,1,7,8,1,4,Sí,Sí,True
+34,43,Hombre,No,,,Sin hijos,,3-5 días por semana,9,7,5,-2,4,7,3,8,9,1,1,Sí,Sí,True
+35,38,Mujer,No,,,Sin hijos,,1-4 veces al mes,7,6,7,1,9,9,0,2,6,4,3,Sí,No,False
+36,42,Mujer,No,,,Sin hijos,,1-4 veces al mes,8,7,7,0,7,6,-1,4,6,2,0,No,No,False
+37,44,Mujer,No,,,Sin hijos,,1-4 veces al mes,6,10,10,0,7,5,-2,6,5,-1,1,Sí,Sí,True
+38,41,Hombre,No,,,Sin hijos,,3-5 días por semana,10,5,3,-2,4,4,0,4,5,1,3,Sí,Sí,True
+39,35,Mujer,No,,,Sin hijos,,3-5 días por semana,6,6,7,1,2,2,0,2,3,1,1,Sí,Sí,True
+40,34,Mujer,No,,,Sin hijos,,3-5 días por semana,8,7,6,-1,7,9,2,5,8,3,3,Sí,Sí,True
+41,41,Hombre,Sí,1,22,Hijo menor 6 o más años,No,Menos de 1 vez al mes,7,7,6,-1,5,5,0,5,6,1,0,Sí,Sí,True
+42,40,Mujer,Sí,2,2,Hijo menor 0-5 años,Sí,Prácticamente todos los días,10,7,4,-3,4,8,4,3,7,4,5,Sí,No,False
+43,49,Mujer,No,,,Sin hijos,,Nunca,2,5,6,1,7,7,0,7,6,-1,0,Sí,No,False
+44,30,Hombre,No,,,Sin hijos,,3-5 días por semana,9,7,3,-4,8,9,1,7,10,3,0,Sí,Sí,True
+45,42,Prefiero no decirlo,Sí,2,2,Hijo menor 0-5 años,Sí,3-5 días por semana,8,8,5,-3,4,5,1,7,7,0,5,Sí,No,False
+46,33,Hombre,No,,,Sin hijos,,1-4 veces al mes,5,8,1,-7,5,10,5,8,10,2,1,Sí,Sí,True
+47,43,Hombre,No,,,Sin hijos,,1-2 días por semana,7,5,5,0,6,6,0,4,6,2,0,Sí,Sí,True
+48,46,Hombre,No,,,Sin hijos,,Nunca,5,5,9,4,8,5,-3,7,5,-2,0,Sí,Sí,True
+49,34,Mujer,Sí,2,4,Hijo menor 0-5 años,Sí,3-5 días por semana,9,7,4,-3,6,8,2,5,8,3,3,Sí,Sí,True
+50,29,Hombre,No,,,Sin hijos,,Prácticamente todos los días,10,3,3,0,8,8,0,6,9,3,4,Sí,Sí,True
